@@ -1,0 +1,4 @@
+学习Git笔记
+1. git add .  把改动加入暂存区
+2. git commit -m "说明文字" 保存到本地版本库
+3. git push 上传到GitHub远程仓库
